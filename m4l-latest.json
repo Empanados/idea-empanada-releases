@@ -1,5 +1,5 @@
 {
-  "version": "1.1.12",
+  "version": "1.1.26",
   "download_url": "https://ideaempanada.gumroad.com/l/groove_sprout",
-  "notes": "T1-T4 tracks, MIDI IN mode, 32 raw slices, Mute/Solo/Kick for incoming MIDI, WAV export, and built-in update notifications."
+  "notes": "4 groove macros (Fill, Push, Swing, Drift), NEW GROOVE, PICK CLIP, TO MIDI / TO AUDIO export, collapsible T1-T4 sound panel, and streamlined DETAILS slice editor."
 }
