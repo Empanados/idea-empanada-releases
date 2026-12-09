@@ -1,5 +1,5 @@
 {
-  "version": "1.1.28",
+  "version": "1.1.32",
   "download_url": "https://ideaempanada.gumroad.com/l/groove_sprout",
-  "notes": "PICK CLIP now keeps focus on your Groove Sprout track & Device View, plus reliable one-click TO AUDIO export."
+  "notes": "Clean TO AUDIO export (no baked-in kick/ducking, Warp & Loop enabled automatically) and single-clock Ableton transport sync fixing double-triggered kicks."
 }
