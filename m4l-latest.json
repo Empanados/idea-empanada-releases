@@ -1,5 +1,5 @@
 {
-  "version": "1.1.26",
+  "version": "1.1.28",
   "download_url": "https://ideaempanada.gumroad.com/l/groove_sprout",
-  "notes": "4 groove macros (Fill, Push, Swing, Drift), NEW GROOVE, PICK CLIP, TO MIDI / TO AUDIO export, collapsible T1-T4 sound panel, and streamlined DETAILS slice editor."
+  "notes": "PICK CLIP now keeps focus on your Groove Sprout track & Device View, plus reliable one-click TO AUDIO export."
 }
