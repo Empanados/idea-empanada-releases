@@ -52,6 +52,16 @@ Installed locations:
 - **CLAP:** `C:\Program Files\Common Files\CLAP\Groove Sprout.clap`
 - **Standalone:** `C:\Program Files\Groove Sprout\Groove Sprout.exe`
 
+### Max for Live (`Groove Sprout.amxd`)
+
+*(Requires Ableton Live Suite or Ableton Live Standard with the Max for Live add-on.)*
+
+1. Download the Max for Live device from **[Gumroad](https://ideaempanada.gumroad.com/l/groove_sprout)** (unpack the archive if zipped).
+2. Drag and drop `Groove Sprout.amxd` directly onto any **MIDI track** in Ableton Live.
+3. *(Recommended)* To access it from Ableton's Browser, copy `Groove Sprout.amxd` into your **User Library**:
+   - **macOS:** `~/Music/Ableton/User Library/Presets/Instruments/Max Instrument/`
+   - **Windows:** `%USERPROFILE%\Documents\Ableton\User Library\Presets\Instruments\Max Instrument\`
+
 ---
 
 ## Uninstalling
@@ -76,3 +86,6 @@ sudo rm -rf "/Library/Audio/Plug-Ins/VST3/Groove Sprout.vst3" \
 Open **Settings → Apps → Installed apps**, find **Groove Sprout**, and click **Uninstall**.
 
 *(Optional: to also remove cached license and update state, delete `%APPDATA%\Groove Sprout\`.)*
+
+### Max for Live
+Delete `Groove Sprout.amxd` from your Ableton **User Library** (`Presets/Instruments/Max Instrument/`) or wherever you saved the device file.
